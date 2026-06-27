@@ -32,8 +32,8 @@ fetch(`https://angola-pna.herokuapp.com/api/get-info/${phone}`, {
             'Content-Type': 'application/json'
         },
         body: JSON.stringify({ 
-           "client_id": "xxx", //not requied yet
-           "secret": "xxx" //not requied yet
+           "client_id": "xxx", //not required yet
+           "secret": "xxx" //not required yet
         })
 
     }).then((response) => response.json())
@@ -51,8 +51,8 @@ fetch(`https://angola-pna.herokuapp.com/api/get-info/${phone}`, {
 ```php
 $phone = '244927562797';
 $url ='https://angola-pna.herokuapp.com/api/get-info/'.$phone;
-$id= "xxx"; //not requied yet
-$secret="xxx"; //not requied yet
+$id= "xxx"; //not required yet
+$secret="xxx"; //not required yet
 $fields = '?client_id='.$id.'&secret='.$secret.'' ;
 $ch = curl_init();
 curl_setopt($ch, CURLOPT_URL, $url.$fields);
@@ -70,8 +70,8 @@ echo $response;
 
 ```python
 phone = '244927562797'
-key= 'xxx' #not requied yet
-secret= 'xxx' #not requied yet
+key= 'xxx' #not required yet
+secret= 'xxx' #not required yet
 response = requests.get('https://angola-pna.herokuapp.com/api/get-info/${phone}?client_id=${key}&secret=${secret}')
 print(response)
 ```
@@ -82,8 +82,8 @@ print(response)
 ```dart
 import 'package:http/http.dart' as http;
 String phone = '244927562797';
-String id= "xxx"; //not requied yet
-String secret="xxx"; //not requied yet
+String id= "xxx"; //not required yet
+String secret="xxx"; //not required yet
 Future<http.Response> fetchPhone() {
   return http.get('https://angola-pna.herokuapp.com/api/get-info/${phone}?client_id=${id}&secret=${secret}');
 }
@@ -124,16 +124,16 @@ func Fetch() {
 ### Available information associated with a phone number
 
 
-| Variable       | Value  | Exemple    | Description   |
+| Variable       | Value  | Example    | Description   |
 | ---            | ---    | ---        | ---           |
-| name           | Full name  |Ravelino de Castro| Requireed field in the registration process on the website and itul for organizations in which they plan to join the API |
+| name           | Full name  |Ravelino de Castro| Required field in the registration process on the website and useful for organizations in which they plan to join the API |
 | bi  | ID card number| 004758993LA045  | Optional field, it is one of the allowed document used to register a phone number |
 | nif  | Taxpayer number | 004758993LA045 | Optional field, it is one of the allowed document used to register a phone number |
 | passport  | Passport number | N2044977| Optional field, it is one of the allowed document used to register a phone number |
 | residence_card  | Residence card | A2N65899   |Optional field, it is one of the allowed document used to register a phone number |
 | email  | E-mail | ravelinodecastro@gmail.com  | This info can be updated |
 | operator  | Operator | Tv Cabo  | It's an object which contains the name of operator and the type, if it is mobile or fixed  |
-| status  | Status | 1 for for active and 0 for disable  | This inform if the number is being used or blocked |
+| status  | Status | 1 for active and 0 for disable  | This inform if the number is being used or blocked |
 | address  | Address | Luanda, Av. 21 de Janeiro - Morro Bento  | This info can be updated  |
 | gender  | Gender | 0 for male, 1 for female and 2 for companies or organizations  | This is a very important field |
 | birth_date  | Birthday | 03-05-1999  | Also another important field  |
@@ -144,6 +144,6 @@ You can always contribute for the improvment of this project, send an email to j
 
 ## Donation
 
-If you think is project can be usefull, donate to mativate the team on keep working on it. [Click here to donate](https://angola-pna.herokuapp.com/#donation-section)
+If you think this project can be useful, donate to motivate the team on keep working on it. [Click here to donate](https://angola-pna.herokuapp.com/#donation-section)
 
 
